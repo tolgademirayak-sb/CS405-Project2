@@ -1,6 +1,7 @@
 # Space Racer
 
-CS405 Project 2 · Yaşar Tolga Demirayak · 30812 · [GitHub repository](https://github.com/tolgademirayak-sb/CS405-Project2)
+CS405 Project 2 · Yaşar Tolga Demirayak · 30812 
+https://github.com/tolgademirayak-sb/CS405-Project2
 
 Fly to Ironfoot with at least one life left. Each asteroid you shoot earns one point. Hitting an asteroid costs one of your three lives. After a hit, the ship blinks for two seconds while protected.
 
