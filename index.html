@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CS405 – Space Racer</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three.webgpu.js",
+          "three/webgpu": "./vendor/three.webgpu.js",
+          "three/tsl": "./vendor/three.tsl.js"
+        }
+      }
+    </script>
+  </head>
+  <body data-mode="loading">
+    <main id="viewport" aria-label="Space Racer"></main>
+    <header>CS405 – Space Racer</header>
+    <aside id="status"><span id="cameraLabel">Chase camera</span><span id="state">Loading</span></aside>
+    <section id="brief" aria-labelledby="briefTitle">
+      <h1 id="briefTitle">Space Racer</h1>
+      <p id="briefText">Fly through the asteroid belt to Ironfoot. Each rock you shoot scores a point.</p>
+      <div id="bindings">
+        <span><kbd>WASD</kbd> Steer</span><span><kbd>↑ ↓</kbd> Speed</span>
+        <span><kbd>Space</kbd> Fire</span><span><kbd>C</kbd> Camera</span>
+        <span><kbd>P</kbd> Pause</span><span><kbd>G</kbd> God mode</span>
+        <span><kbd>R</kbd> Restart</span>
+      </div>
+      <dl id="flightResult" hidden>
+        <div><dt>Final score</dt><dd id="finalScore"></dd></div>
+        <div><dt>Flight time</dt><dd id="flightTime"></dd></div>
+      </dl>
+      <button id="action" disabled><span id="actionLabel">Loading…</span><kbd>Enter ↵</kbd></button>
+    </section>
+    <div id="aim" aria-hidden="true"></div>
+    <div id="hit"></div>
+    <footer>
+      <div><small>Lives</small><strong id="health">♥♥♥</strong></div>
+      <div><small>Score</small><strong id="score">0</strong></div>
+      <div><small>Speed</small><strong id="speed">24</strong> m/s</div>
+      <div><small>To Ironfoot</small><strong id="dist">2,600</strong> m</div>
+    </footer>
+    <aside id="keys">
+      WASD Steer · ↑↓ Speed · Space Fire<br />C View · P Pause · G God mode · R Restart
+    </aside>
+    <div id="error" role="alert" hidden></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
